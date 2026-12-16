@@ -1,0 +1,19 @@
+name: Feature Request
+description: Suggest an improvement or missing operational workflow
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or kitchen workflow gap
+      description: Explain what you are trying to accomplish.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe the simplest useful solution.
+    validations:
+      required: true

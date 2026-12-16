@@ -1,0 +1,29 @@
+name: Bug Report
+description: Report a crash, incorrect calculation, or API/UI issue
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the unexpected behavior and any visible error message.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Seed database with `npm --prefix backend run seed -- --reset`
+        2. Navigate to '...'
+        3. Click '...'
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "e.g., Windows 11 / Node v22.13.1 / Chrome"
+    validations:
+      required: false
