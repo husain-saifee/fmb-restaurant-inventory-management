@@ -9,9 +9,9 @@
 
 Calm, focused restaurant inventory tracking, recipe-aware daily usage logging, and weekly budget reporting backed by Express and SQLite.
 
-![License](https://img.shields.io/github/license/husain-saifee/kitchen-ledger?style=flat-square&color=2f5d50&labelColor=1c201e)
-![Last Commit](https://img.shields.io/github/last-commit/husain-saifee/kitchen-ledger?style=flat-square&color=2f5d50&labelColor=1c201e)
-![Repo Size](https://img.shields.io/github/repo-size/husain-saifee/kitchen-ledger?style=flat-square&color=3b443e&labelColor=1c201e)
+![License](https://img.shields.io/github/license/husain-saifee/fmb-restaurant-inventory-management?style=flat-square&color=2f5d50&labelColor=1c201e)
+![Last Commit](https://img.shields.io/github/last-commit/husain-saifee/fmb-restaurant-inventory-management?style=flat-square&color=2f5d50&labelColor=1c201e)
+![Repo Size](https://img.shields.io/github/repo-size/husain-saifee/fmb-restaurant-inventory-management?style=flat-square&color=3b443e&labelColor=1c201e)
 ![Node](https://img.shields.io/badge/Node.js-22.x-3b443e?style=flat-square&labelColor=1c201e)
 ![Express](https://img.shields.io/badge/Express-4.21-3b443e?style=flat-square&labelColor=1c201e)
 ![React](https://img.shields.io/badge/React-19.0-3b443e?style=flat-square&labelColor=1c201e)
@@ -82,7 +82,7 @@ flowchart LR
 **Windows PowerShell**
 
 ```powershell
-git clone https://github.com/husain-saifee/kitchen-ledger.git; cd kitchen-ledger
+git clone https://github.com/husain-saifee/fmb-restaurant-inventory-management.git; cd fmb-restaurant-inventory-management
 npm --prefix backend ci && npm --prefix frontend ci
 npm --prefix backend run seed
 Start-Process node -ArgumentList "backend/server.js"
@@ -92,7 +92,7 @@ npm --prefix frontend start
 **macOS / Linux (POSIX)**
 
 ```bash
-git clone https://github.com/husain-saifee/kitchen-ledger.git && cd kitchen-ledger
+git clone https://github.com/husain-saifee/fmb-restaurant-inventory-management.git && cd fmb-restaurant-inventory-management
 npm --prefix backend ci && npm --prefix frontend ci
 npm --prefix backend run seed
 npm --prefix backend start &
