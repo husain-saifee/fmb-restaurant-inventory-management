@@ -13,19 +13,54 @@
   --accent: #2f5d50;
   --accent-hover: #24493e;
   --accent-soft: #eaf3ee;
+  --accent-contrast: #ffffff;
 
   --ok-bg: #eaf3ee;
   --ok-text: #22543d;
+  --ok-border: #c5ded1;
   --warn-bg: #fdf4e7;
   --warn-text: #8a5300;
+  --warn-border: #ebd5b0;
   --danger-bg: #fceceb;
   --danger-text: #a62626;
   --danger-border: #efc7c4;
+  --danger-row-bg: #fdf8f7;
 
   --radius-sm: 6px;
   --radius-md: 10px;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --font-sans: 'Plus Jakarta Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-canvas: #121513;
+    --bg-surface: #191d1a;
+    --bg-subtle: #222824;
+    --bg-hover: #1e2420;
+    --border: #2c332e;
+    --border-strong: #3b443e;
+
+    --text-primary: #ecefe9;
+    --text-secondary: #a4ada6;
+    --text-muted: #7f8881;
+
+    --accent: #4c8c79;
+    --accent-hover: #5ca28d;
+    --accent-soft: #1d312b;
+    --accent-contrast: #0f1613;
+
+    --ok-bg: #182d23;
+    --ok-text: #86cfa8;
+    --ok-border: #294b3b;
+    --warn-bg: #302514;
+    --warn-text: #efc174;
+    --warn-border: #4e3b1f;
+    --danger-bg: #331b1c;
+    --danger-text: #ef8a88;
+    --danger-border: #5a2c2d;
+    --danger-row-bg: #241818;
+  }
 }
 
 *,
@@ -298,13 +333,13 @@ h2 {
 .banner-success {
   background-color: var(--ok-bg);
   color: var(--ok-text);
-  border-color: #c5ded1;
+  border-color: var(--ok-border);
 }
 
 .banner-warn {
   background-color: var(--warn-bg);
   color: var(--warn-text);
-  border-color: #ebd5b0;
+  border-color: var(--warn-border);
 }
 
 /* Forms & Controls */
@@ -382,7 +417,7 @@ textarea:disabled {
   border-radius: var(--radius-sm);
   border: 1px solid transparent;
   background-color: var(--accent);
-  color: #ffffff;
+  color: var(--accent-contrast);
   font: inherit;
   font-size: 0.88rem;
   font-weight: 600;
@@ -509,7 +544,7 @@ tr.critical-stock td:first-child {
 
 tr.low-stock,
 tr.critical-stock {
-  background-color: #fdf8f7;
+  background-color: var(--danger-row-bg);
 }
 
 tr.sufficient-stock {

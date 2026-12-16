@@ -930,6 +930,20 @@ export async function createApp(options = {}) {
 
 const isDirectRun = process.argv[1] && path.resolve(process.argv[1]) === __filename;
 if (isDirectRun) {
+  if (process.argv.includes('--help') || process.argv.includes('-h')) {
+    console.log(
+      [
+        'Kitchen Ledger API Server',
+        '',
+        'Usage: node server.js [--help]',
+        '',
+        'Environment variables:',
+        '  PORT     HTTP listening port (default: 5000)',
+        '  DB_PATH  Path to SQLite database file (default: backend/restaurant.db)',
+      ].join('\n')
+    );
+    process.exit(0);
+  }
   const port = Number(process.env.PORT) || 5000;
   const { app } = await createApp();
   app.listen(port, () => {

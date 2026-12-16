@@ -158,6 +158,20 @@ export async function seedDatabase(options = {}) {
 
 const isDirectRun = process.argv[1] && path.resolve(process.argv[1]) === __filename;
 if (isDirectRun) {
+  if (process.argv.includes('--help') || process.argv.includes('-h')) {
+    console.log(
+      [
+        'Kitchen Ledger Deterministic Database Seeder',
+        '',
+        'Usage: node seed.js [--reset] [--help]',
+        '',
+        'Options:',
+        '  --reset  Clear existing tables before inserting sample kitchen data',
+        '  --help   Show this help message',
+      ].join('\n')
+    );
+    process.exit(0);
+  }
   const reset = process.argv.includes('--reset');
   const result = await seedDatabase({ reset });
   console.log(JSON.stringify(result));
