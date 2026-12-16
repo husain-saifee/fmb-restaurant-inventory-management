@@ -9,6 +9,7 @@
 
 Calm, focused restaurant inventory tracking, recipe-aware daily usage logging, and weekly budget reporting backed by Express and SQLite.
 
+![CI](https://img.shields.io/github/actions/workflow/status/husain-saifee/fmb-restaurant-inventory-management/ci.yml?branch=main&style=flat-square&color=2f5d50&labelColor=1c201e)
 ![License](https://img.shields.io/github/license/husain-saifee/fmb-restaurant-inventory-management?style=flat-square&color=2f5d50&labelColor=1c201e)
 ![Last Commit](https://img.shields.io/github/last-commit/husain-saifee/fmb-restaurant-inventory-management?style=flat-square&color=2f5d50&labelColor=1c201e)
 ![Repo Size](https://img.shields.io/github/repo-size/husain-saifee/fmb-restaurant-inventory-management?style=flat-square&color=3b443e&labelColor=1c201e)
